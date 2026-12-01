@@ -148,16 +148,18 @@ _**<h6>Last updated: November 9, 2026</h6>**_
   *IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)*, pp.1092–1101.  
   https://doi.org/10.1109/cvprw53098.2021.00120
 
+#### Road Emissions (WattTime)
+
+- Doctor, Z., Lewis, C., Moore, D.P., Raniga, K. and Davitt, A., 2026.  
+  **Comment on ‘Assessing the accuracy of the Climate TRACE global vehicular CO2 emissions’.**  
+  *Environmental Research Letters*.  
+  https://doi.org/10.1088/1748-9326/aeb9f8
+
 ---
 
 ## 2. Preprints Authored or Co-Authored by Climate TRACE Coalition Members
 
 Articles posted to preprint servers (arXiv, ESS Open Archive) that have not yet been peer reviewed or published in a journal.
-
-- Doctor, Z., Lewis, C., Moore, D.P., Raniga, K. and Davitt, A., 2026.  
-  **Comment on 'Assessing the accuracy of the Climate TRACE global vehicular CO₂ emissions'.**  
-  *ESS Open Archive* [preprint].  
-  https://doi.org/10.22541/essoar.15005898/v1
 
 - Lancellotti, B.V., Malof, J.M., Davitt, A., McCormick, G., Anderson, S., Carbó-Mestre, P., Collins, G., Crane, V., Doctor, Z., Ebri, G., Foster, K., Gowdy, T.M., Guzzardi, M., Heal, J., Hunter, H., Kroodsma, D., Galib, K.M., Markakis, P.J., McDonald, G., Moore, D.P., Nguyen, E.D., Parvu, S., Pekala, M., Piatko, C.D., Piscopo, A., Powell, M., Raniga, K., Reilly, E.P., Robinette, M., Saraswat, I., Sicurello, P., Söldner-Rembold, I., Song, R., Underwood, C. and Bradbury, K., 2025.  
   **Closing Gaps in Emissions Monitoring with Climate TRACE.**  
