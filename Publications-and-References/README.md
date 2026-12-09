@@ -313,6 +313,11 @@ Articles posted to preprint servers (arXiv, ESS Open Archive) that have not yet 
 
 ### Remote Sensing and Emissions Monitoring
 
+- Shi, Y. and Hu, X., 2026.  
+  **Facility-event sensitivity of gridded CO₂ emission inventories around coal-power retirements in China.**  
+  *Carbon Management*, 18(1).  
+  https://doi.org/10.1080/17583004.2026.2773164
+
 - Kania, F.M., 2026.  
   **Toward Reliable Emission Reporting: A Comparative Study of GHGRP Self-Reports and Climate TRACE Satellite Data.**  
   *Junior Management Science*, 11(3), pp.561–597.  
