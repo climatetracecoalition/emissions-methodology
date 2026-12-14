@@ -6,7 +6,7 @@
 ### Refer to our most [up-to-date methodologies](../Sector-Methodologies/) for specific sector approaches to estimate emissions. 
 ### To view and download Climate TRACE emissions data, visit the [Climate TRACE website](https://climatetrace.org/).
 
-_**<h6>Last updated: November 9, 2026</h6>**_
+_**<h6>Last updated: December 10, 2026</h6>**_
 ---
 
 ## 1. Articles Authored or Co-Authored by Climate TRACE Coalition Members
